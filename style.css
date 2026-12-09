@@ -39,3 +39,19 @@ nav button{min-height:44px}
  #rounding{margin:2px 0 5px}
  #convert .comp{padding-top:5px}
 }
+
+.head-status{display:flex;align-items:center;gap:9px}
+#saveDot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#e86660;flex:none}
+#saveDot.saved{background:#f5f1e7}
+.film-card{margin:0;padding:10px 13px;border-color:#76603e;border-radius:13px}
+.film-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:7px}
+.film-heading>div:first-child{min-width:0}
+#filmBrand{display:block;font-size:17px;overflow-wrap:anywhere;margin-top:3px}
+#filmIso{color:var(--gold);font-size:28px;font-weight:750;white-space:nowrap;font-variant-numeric:tabular-nums}
+.film-card .row{gap:6px}.film-card .row button{min-height:38px;padding:5px 9px}
+.film-card #rollSelect{min-height:38px;font-size:13px;padding:5px 8px}
+nav{gap:4px}nav button{min-width:0;padding:8px 3px}
+#evReadout{color:var(--gold);font-size:36px;font-weight:700}
+.ev-row{display:grid;grid-template-columns:42px 1fr 88px;gap:6px;align-items:center;padding:9px 5px;border-top:1px solid var(--line);font-size:13px}
+.ev-row.selected{background:#efbd6b;color:#211b12;border-radius:8px;font-weight:650}
+.ev-row>span:last-child{text-align:right;font-variant-numeric:tabular-nums}
