@@ -55,3 +55,30 @@ nav{gap:4px}nav button{min-width:0;padding:8px 3px}
 .ev-row{display:grid;grid-template-columns:42px 1fr 88px;gap:6px;align-items:center;padding:9px 5px;border-top:1px solid var(--line);font-size:13px}
 .ev-row.selected{background:#efbd6b;color:#211b12;border-radius:8px;font-weight:650}
 .ev-row>span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+
+/* Manual exposure: fixed reading above, controls near the thumb. */
+main:has(#convert:not([hidden])){display:flex;flex-direction:column;min-height:100dvh}
+main:has(#convert:not([hidden])) #convert{flex:1;min-height:0}
+#convert .meter-card{display:flex;flex-direction:column;justify-content:center;align-items:center;flex:1;min-height:116px;gap:5px;padding:12px 18px}
+#convert .meter-card h2{font-size:13px;color:var(--muted);font-weight:500;margin:0}
+#ev{display:block;color:var(--gold);font-size:48px;font-weight:700;line-height:1.12;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ev-scale{width:100%;max-width:320px;padding:0 8px;margin-top:5px}
+.ev-track{height:24px;position:relative}
+.ev-track::before{content:"";position:absolute;left:0;right:0;top:13px;height:1px;background:#66685f}
+.ev-ticks,.ev-labels{display:flex;justify-content:space-between}
+.ev-ticks{height:24px;align-items:center;position:relative}
+.ev-ticks i{height:8px;width:1px;background:#8c8c83}
+.ev-ticks i.major{height:15px}
+.ev-ticks i:nth-child(7){height:17px;background:var(--ink);width:2px}
+#evMarker{position:absolute;top:0;left:50%;transform:translateX(-50%);width:12px;height:9px;background:var(--gold);clip-path:polygon(0 0,100% 0,50% 100%);z-index:1}
+.ev-labels{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;margin:0 -7px}
+.ev-labels span{width:15px;text-align:center}
+#convert .film-controls .readout:last-child{margin-bottom:0}
+#convert .film-controls .readout select{font-size:36px}
+.film-card .row button,.film-card #rollSelect{min-height:44px}
+#filmBrand{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+#rollSelect{font-size:16px!important}
+@media (max-height:740px){
+ #convert .meter-card{min-height:106px;gap:3px;padding:8px 16px}
+ #ev{font-size:40px}
+}
